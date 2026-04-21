@@ -1,0 +1,42 @@
+---TIC TAC TOC - AUFGABE 1EXT
+
+---Explanation
+
+This program is an extension of the AUFGABE 1 program, with improvements and the implementation of more
+sophisticated intelligence for the robot. All other attributes remain the same as in the main code.
+
+---Components
+
+Smartest robot
+The robot tries to win if possible.
+The robot tries to block the opponent if possible.
+The robot tries to gain an advantage in the center of the board.
+If none of the above is possible, the robot plays randomly.
+
+--- Project Structure
+
+aufgabe1/
+│
+├─ src/main/java/
+│ ├─ engine/
+│ │ ├─ GameConfig.java # Stores the board, checks the winner and controls rounds
+│ │ └─ GameEng.java # Controls the game flow (player + robot)
+│ │
+│ ├─ player/
+│ │ └─ AdvancerRobot.java # Advance robot intelligence
+│ │ └─ Robot.java # Basic robot intelligence (random movement)
+│ │ └─ FakeRobot.java # Robot gameplay simulation for testing
+│ │
+│ └─ ui/
+│ └─ TicTacToe.java # Terminal interface and game loop
+│
+└─ src/test/java/
+└─ (JUnit tests of the AdvancerRobot)
+
+--- How to start the code
+
+- Java 8+ (JDK)
+- Recommended IDE: IntelliJ IDEA or Eclipse
+- Junit 4- 4.13.1
+- Jupiter 5 - 5.14.1
+

@@ -1,0 +1,47 @@
+---TIC TAC TOC - AUFGABE 1
+
+---Explanation
+
+This code aims to simulate a tic-tac-toe game with the possibility for the player to move (W, A, S, D)
+around the board and interact with the positions they wish to play. The opponent is a robot with a simple
+(random) logic in choosing its moves. The game allows more than one play if the player wishes.
+
+---Components
+
+3x3 Board
+Movement (W, A, S, D)
+Simple Robot Intelligence
+Input Verification
+Move Validation (occupied positions)
+Winner or Draw Validation
+Print to the display
+
+--- Project Structure
+
+aufgabe1/
+│
+├─ src/main/java/
+│ ├─ engine/
+│ │ ├─ GameConfig.java # Stores the board, checks the winner and controls rounds
+│ │ └─ GameEng.java # Controls the game flow (player + robot)
+│ │
+│ ├─ player/
+│ │ └─ Robot.java # Basic robot intelligence (random movement)
+│ │ └─ FakeRobot.java # Robot gameplay simulation for testing
+│ │
+│ └─ ui/
+│ └─ TicTacToe.java # Terminal interface and game loop
+│
+└─ src/test/java/
+└─ (JUnit tests of the GameConfig and GameEng classes)
+
+--- How to start the code
+
+- Java 8+ (JDK)
+- Recommended IDE: IntelliJ IDEA or Eclipse
+- Junit 4- 4.13.1
+- Jupiter 5 - 5.14.1
+
+
+
+
